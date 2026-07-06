@@ -204,16 +204,12 @@ export function Navbar() {
               <UserDropdown user={user} authenticated={authenticated} />
             ) : (
               <div className="flex items-center gap-3">
-                <div className="hidden lg:block text-right">
-                  <p className="text-sm font-medium text-white">{roleLabel}</p>
-                  <p className="text-xs text-muted-foreground">{roleSummary}</p>
-                </div>
                 <button
                   className="bg-white/5 hover:bg-white/15 px-4 py-1 rounded-lg transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                   onClick={handleOpenLogin}
                   disabled={loadingProviders}
                 >
-                  {loadingProviders ? "Loading..." : "Sign in to apply"}
+                  {loadingProviders ? "Loading..." : "Sign In"}
                 </button>
               </div>
             )}

@@ -29,7 +29,7 @@ const getSocialProviders = () => {
     return providers;
   }
 
-  throw new Error("No OAuth providers configured in environment variables");
+  return {};
 };
 
 export const auth = betterAuth({

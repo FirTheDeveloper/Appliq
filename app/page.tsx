@@ -5,7 +5,7 @@ import {
 import { useEffect, useState } from "react";
 import { authClient } from "@/libs/auth-client";
 import axios from "axios";
-import { AuthSession, Suggestion } from "@/types/types";
+import { AuthSession } from "@/types/types";
 import { LoginModal } from "@/components/loginModal";
 import toast from "react-hot-toast";
 
