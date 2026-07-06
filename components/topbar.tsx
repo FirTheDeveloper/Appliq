@@ -87,9 +87,6 @@ function UserDropdown({ user, authenticated }: { user: SessionUser; authenticate
     window.location.reload();
   }
 
-  const roleLabel = getRoleLabel(user.role, authenticated);
-  const roleSummary = getRoleSummary(user.role, authenticated);
-
   return (
     <div ref={ref} className="relative">
       <button
@@ -120,14 +117,10 @@ function UserDropdown({ user, authenticated }: { user: SessionUser; authenticate
                 <span className="truncate">{user.name}</span>
                 <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-2 py-0.5 text-[11px] font-medium text-white/80">
                   {getRoleIcon(user.role)}
-                  {roleLabel}
                 </span>
               </p>
               <p className="text-xs text-muted-foreground truncate">
                 {user.email}
-              </p>
-              <p className="mt-1 text-[11px] leading-4 text-muted-foreground">
-                {roleSummary}
               </p>
             </div>
             <div className="p-1">
